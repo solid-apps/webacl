@@ -1,0 +1,14 @@
+{
+  "name": "webacl",
+  "short_name": "webacl",
+  "description": "Permissions lens for your Solid pod — effective access, the inheritance chain to root, and ACL editing.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#2a3140",
+  "theme_color": "#2a3140",
+  "handles": ["url"],
+  "icons": [
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

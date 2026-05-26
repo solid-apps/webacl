@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>webacl — who can access your Solid pod</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+  <meta name="theme-color" content="#2a3140">
+</head><body>
+  <div class="topbar">
+    <span class="brand">webacl</span>
+    <span class="tagline">who can access this</span>
+    <a class="root" href="../../../" title="Go to your pod root">↑ root</a>
+  </div>
+
+  <div class="wrap">
+    <form id="bar" class="bar" autocomplete="off">
+      <input id="url" class="url" type="text" spellcheck="false"
+             placeholder="https://your.pod/public/notes/  — a resource or container to inspect">
+      <button id="go" class="go" type="submit">Inspect</button>
+    </form>
+    <div id="app"></div>
+  </div>
+
+  <div id="toast" class="toast" hidden></div>
+
+  <script src="https://unpkg.com/xlogin"></script>
+  <script src="intents.js"></script>
+  <script src="app.js"></script>
+</body></html>
